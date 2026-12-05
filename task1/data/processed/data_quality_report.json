@@ -1,0 +1,23 @@
+{
+    "total_raw_articles": 25,
+    "total_cleaned_articles": 25,
+    "missing_titles": 0,
+    "missing_urls": 0,
+    "missing_content": 0,
+    "missing_publication_dates": 25,
+    "duplicate_articles": 0,
+    "short_articles_removed": 0,
+    "articles_by_state": {
+        "Andhra Pradesh": 5,
+        "Telangana": 5,
+        "Tamil Nadu": 5,
+        "Karnataka": 5,
+        "Kerala": 5
+    },
+    "articles_by_category": {
+        "business": 13,
+        "agriculture": 20,
+        "culture": 23,
+        "tourism": 9
+    }
+}

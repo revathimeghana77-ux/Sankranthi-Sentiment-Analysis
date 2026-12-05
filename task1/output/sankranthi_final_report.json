@@ -1,0 +1,471 @@
+{
+    "project": "Sankranthi Business Sentiment Intelligence System",
+    "festival": "Sankranthi / Pongal / Makara Sankranti",
+    "target_year": 2027,
+    "total_articles_analyzed": 25,
+    "overall_sentiment": {
+        "Negative": 2,
+        "Positive": 14,
+        "Neutral": 7,
+        "Insufficient Evidence": 2
+    },
+    "business_sector_mentions": {
+        "Retail": 17,
+        "Agriculture": 17,
+        "Tourism": 9,
+        "Automotive": 1,
+        "Jewelry": 1,
+        "Apparel": 1,
+        "Hospitality": 7,
+        "Transportation": 4,
+        "FMCG": 1,
+        "Textiles and Apparel": 1,
+        "Agricultural Supply and Allied Sectors": 1,
+        "Travel & Transport": 1
+    },
+    "regional_analysis": {
+        "Andhra Pradesh": {
+            "total_articles": 5,
+            "sentiment_distribution": {
+                "Negative": 2,
+                "Positive": 2,
+                "Neutral": 1
+            },
+            "articles": [
+                {
+                    "title": "India Sugarcane Market Size, Share & Forecast 2027-2033",
+                    "sentiment": "Negative",
+                    "relevant": true,
+                    "sectors": [
+                        "Retail",
+                        "Agriculture"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [
+                        "Andhra Pradesh sugarcane output fell from 4138.64 thousand tons in 2020-21 to 1985.32 thousand tons",
+                        "Retail sugar rose from USD 0.5 per kg on July 20, 2026 to USD 0.58 per kg on August 20, 2026",
+                        "India sugarcane market size is estimated at USD 21.42 billion in 2026 and projected to reach USD 21.77 billion in 2027"
+                    ],
+                    "confidence": 0.9
+                },
+                {
+                    "title": "“Makar Sankranthi 2026: Meaning, Traditions, Food, Regional Variations & Complete Guide” - COMPETITIVE ENGLISH",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Retail",
+                        "Agriculture"
+                    ],
+                    "time_period": "Unknown",
+                    "evidence": [
+                        "Spike in sales of sugarcane, jaggery, sesame, flowers and seasonal produce",
+                        "Busy markets for kites, manja, clay pots",
+                        "Rabi harvest is ready in many regions, with fresh produce like paddy, sugarcane, lentils and sesame entering the market"
+                    ],
+                    "confidence": 0.95
+                },
+                {
+                    "title": "https://cacp.da.gov.in/Document/EnglishReports/Sugarcane%20report%20final_Dec25_20260506100048275.pdf",
+                    "sentiment": "Neutral",
+                    "relevant": false,
+                    "sectors": [
+                        "Agriculture"
+                    ],
+                    "time_period": "Unknown",
+                    "evidence": [
+                        "Andhra Pradesh cane price payable was 412 crore with arrears of 28 crore (6.8 percent) for the 2024-25 season.",
+                        "Sugar industry balance sheet, production data, and cane price arrears across various states."
+                    ],
+                    "confidence": 1.0
+                },
+                {
+                    "title": "Sugarcane cultivation in Andhra faces fresh setback amid El Niño fears - ChiniMandi",
+                    "sentiment": "Negative",
+                    "relevant": true,
+                    "sectors": [
+                        "Agriculture"
+                    ],
+                    "time_period": "Unknown",
+                    "evidence": [
+                        "Farmers are reluctant to plant cane despite better returns compared with paddy due to labour shortages, rising cultivation and harvesting costs, and the closure of sugar mills.",
+                        "Emerging El Niño conditions and an erratic southwest monsoon have raised concerns over sugarcane cultivation, warning of lower cane production and a further decline in jaggery output."
+                    ],
+                    "confidence": 0.85
+                },
+                {
+                    "title": "India Cane Sugar Market Size | Industry Growth & Forecast Analysis",
+                    "sentiment": "Positive",
+                    "relevant": false,
+                    "sectors": [
+                        "Agriculture"
+                    ],
+                    "time_period": "Unknown",
+                    "evidence": [
+                        "Sugar mills are expanding capacity, as seen in Davangere Sugar Company's 45 KLPD capacity increase and 15,000-acre cultivation area expansion.",
+                        "Andhra Pradesh supports regional production through focused development programs.",
+                        "The region's established export infrastructure facilitates access to international markets."
+                    ],
+                    "confidence": 0.9
+                }
+            ]
+        },
+        "Telangana": {
+            "total_articles": 5,
+            "sentiment_distribution": {
+                "Positive": 2,
+                "Insufficient Evidence": 2,
+                "Neutral": 1
+            },
+            "articles": [
+                {
+                    "title": "Sankranti 2027 | Bhogi, Makara Sankranti & Kanuma Dates",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Tourism"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [
+                        "cities empty into villages, and four days of celebration honour the harvest, the cattle, and the land",
+                        "the year's biggest homecoming, when cities empty into villages"
+                    ],
+                    "confidence": 0.8
+                },
+                {
+                    "title": "Sankranti in Telangana in 2027 | by Office Holidays",
+                    "sentiment": "Insufficient Evidence",
+                    "relevant": true,
+                    "sectors": [
+                        "Agriculture"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [],
+                    "confidence": 0.5
+                },
+                {
+                    "title": "Sankranti in Telangana in 2027 | Office Holidays",
+                    "sentiment": "Neutral",
+                    "relevant": true,
+                    "sectors": [
+                        "Agriculture",
+                        "Retail"
+                    ],
+                    "time_period": "Unknown",
+                    "evidence": [
+                        "Marking the start of spring, the end of the traditional farming season and the gathering of the first food from the harvest.",
+                        "A day to offer thanks to the village cows and oxen, who played a key role in the season's farming as they are used to plough the land."
+                    ],
+                    "confidence": 0.8
+                },
+                {
+                    "title": "The Telangana Marketing Calendar: When to Run Ads Around Sankranti, Dasara and Ugadi",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Retail",
+                        "Agriculture",
+                        "Automotive",
+                        "Jewelry",
+                        "Apparel"
+                    ],
+                    "time_period": "Unknown",
+                    "evidence": [
+                        "Sankranti is the biggest spending festival in Telangana.",
+                        "Harvest bonus lands and families buy gold, vehicles, home goods and clothes."
+                    ],
+                    "confidence": 0.95
+                },
+                {
+                    "title": "Sankranti (Auspicious Day) - Hindu Festival 2027 - KalaCalendar",
+                    "sentiment": "Insufficient Evidence",
+                    "relevant": true,
+                    "sectors": [
+                        "Agriculture",
+                        "Retail"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [],
+                    "confidence": 0.85
+                }
+            ]
+        },
+        "Tamil Nadu": {
+            "total_articles": 5,
+            "sentiment_distribution": {
+                "Positive": 5
+            },
+            "articles": [
+                {
+                    "title": "Pongal 2027 Tamil Nadu: A Visitor's Guide",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Tourism",
+                        "Hospitality",
+                        "Transportation",
+                        "Retail",
+                        "Agriculture"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [
+                        "Trains fill up quickly as city workers head home",
+                        "Roads around temple towns and rural districts carry more traffic than usual",
+                        "Many shops, offices and some government services close on Thai Pongal itself and on the days close to it",
+                        "Hotels in smaller temple towns can also sell out well ahead of the dates"
+                    ],
+                    "confidence": 0.95
+                },
+                {
+                    "title": "Turning Pongal Demand into Opportunity with Strategic Business Financing",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Retail",
+                        "FMCG",
+                        "Textiles and Apparel",
+                        "Agricultural Supply and Allied Sectors"
+                    ],
+                    "time_period": "Unknown",
+                    "evidence": [
+                        "Increased demand for groceries, sugarcane, rice, jaggery, and traditional sweets offers retailers a chance to boost sales.",
+                        "Families often purchase new clothing for this festival's celebrations, creating a seasonal peak in demand for traditional attire.",
+                        "Suppliers of fresh produce, dairy products, and organic goods benefit from heightened consumption."
+                    ],
+                    "confidence": 0.9
+                },
+                {
+                    "title": "Pongal Festival 2027: Significance & Celebrations in South India",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Retail",
+                        "Tourism",
+                        "Agriculture"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [
+                        "sugarcane markets",
+                        "plan your trip around Pongal week",
+                        "travel tips, and the best places to celebrate Pongal"
+                    ],
+                    "confidence": 0.95
+                },
+                {
+                    "title": "Pongal 2027: Dates, Four Days, Rituals & Travel Guide | Wokeey",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Tourism",
+                        "Travel & Transport",
+                        "Hospitality",
+                        "Retail",
+                        "Agriculture"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [
+                        "Mid-January is a peak travel and family-visit period in Tamil Nadu",
+                        "Book trains, flights and hotels early",
+                        "Full trains/buses for family travel",
+                        "Book transport and lodging well ahead of 14-17 January",
+                        "Main harvest day"
+                    ],
+                    "confidence": 0.95
+                },
+                {
+                    "title": "Pongal 2027 Tamil Nadu Travel Guide | WanderLust Blog",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Tourism",
+                        "Hospitality",
+                        "Retail"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [
+                        "Staying in a village homestay can be the most memorable way to experience Pongal",
+                        "Arrive, see a few heritage sites, and visit a market to buy sugarcane, turmeric and fresh vegetables used in the festival"
+                    ],
+                    "confidence": 0.95
+                }
+            ]
+        },
+        "Karnataka": {
+            "total_articles": 5,
+            "sentiment_distribution": {
+                "Neutral": 2,
+                "Positive": 3
+            },
+            "articles": [
+                {
+                    "title": "Makar Sankranti 2027 - The Harvest Festival of India - Holidify",
+                    "sentiment": "Neutral",
+                    "relevant": true,
+                    "sectors": [
+                        "Retail",
+                        "Agriculture"
+                    ],
+                    "time_period": "Unknown",
+                    "evidence": [
+                        "wearing new clothes",
+                        "sharing food and sets made from winter special ingredients"
+                    ],
+                    "confidence": 0.8
+                },
+                {
+                    "title": "Makar Sankranti Festival",
+                    "sentiment": "Neutral",
+                    "relevant": true,
+                    "sectors": [
+                        "Agriculture",
+                        "Retail"
+                    ],
+                    "time_period": "Unknown",
+                    "evidence": [
+                        "Suggi is the harvest festival for the farmers",
+                        "Use of white sesame seeds, dry coconuts, fried groundnuts, jaggery, and sugarcane as offerings and exchanged items"
+                    ],
+                    "confidence": 0.95
+                },
+                {
+                    "title": "In Bengaluru Markets, Sankranti Arrives With Sweet Deals And Costly Flowers | Bengaluru-news News - News18",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Retail",
+                        "Agriculture"
+                    ],
+                    "time_period": "Unknown",
+                    "evidence": [
+                        "Markets across Bengaluru are buzzing with shoppers picking up festival essentials.",
+                        "Stalls flooded with heaps of sugarcane, sweet potatoes, field beans, and groundnuts.",
+                        "Specific market pricing provided: Jasmine flowers at Rs 1200 to Rs 1800 per kg, Crossandra at Rs 800 per kg, white sugarcane at Rs 100 to Rs 120 per pair, and black sugarcane at Rs 120 to Rs 150 per pair."
+                    ],
+                    "confidence": 0.95
+                },
+                {
+                    "title": "Makar Sankranti 2027 Date, Rituals & Significance",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Agriculture",
+                        "Retail"
+                    ],
+                    "time_period": "Unknown",
+                    "evidence": [
+                        "Farmers see it as a natural New Year for the fields, warmer weather and renewed work ahead.",
+                        "The main crop is in by mid-January across much of India, so the day doubles as a harvest festival."
+                    ],
+                    "confidence": 0.9
+                },
+                {
+                    "title": "Makara Sankranti in Karnataka: Ellu-Bella, Suggi, Customs",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Retail",
+                        "Agriculture"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [
+                        "Strong demand for sugarcane, flowers and jujube fruit before the festival, as noted in a PTI report from Bengaluru.",
+                        "Tall stalks of the dark local variety of sugarcane (kari kabbu) piled along Mysuru footpaths in Sankranti week."
+                    ],
+                    "confidence": 0.95
+                }
+            ]
+        },
+        "Kerala": {
+            "total_articles": 5,
+            "sentiment_distribution": {
+                "Positive": 2,
+                "Neutral": 3
+            },
+            "articles": [
+                {
+                    "title": "Makaravilakku - Art and Culture Notes",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Transportation",
+                        "Hospitality",
+                        "Retail"
+                    ],
+                    "time_period": "Unknown",
+                    "evidence": [
+                        "Makaravilakku significantly boosts tourism and the local economy in Kerala.",
+                        "Attracts millions of devotees, leading to increased demand for transportation, accommodation, and local services.",
+                        "Benefits small businesses, including vendors, hotels, and transport operators, providing them with substantial seasonal income."
+                    ],
+                    "confidence": 0.95
+                },
+                {
+                    "title": "Sabarimala Pilgrimage 2026-27: Dates, Darshan, Pooja Timings & Travel Guide - ILLIKKALAM Lakeside Cottages Kumarakom: Kumarakom Hotel Resort with Affordable Lakeside Lake Facing Cottages | Official Website.",
+                    "sentiment": "Neutral",
+                    "relevant": true,
+                    "sectors": [
+                        "Tourism",
+                        "Hospitality"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [
+                        "Travancore Devaswom Board announced virtual queue booking opening for the 2026-27 season.",
+                        "Substantial crowd levels during Makaravilakku and Mandala Pooja require planning for transportation and darshan."
+                    ],
+                    "confidence": 0.9
+                },
+                {
+                    "title": "Sabarimala Yatra 2026-27: Dates, Makaravilakku",
+                    "sentiment": "Neutral",
+                    "relevant": true,
+                    "sectors": [
+                        "Tourism",
+                        "Hospitality",
+                        "Transportation"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [
+                        "Hotels and lodges in Pathanamthitta, Ranni, Erumeli and Kottayam work well for accommodation.",
+                        "Drivers make the Nilakkal trip all through the season."
+                    ],
+                    "confidence": 0.9
+                },
+                {
+                    "title": "Sabarimala Temple Pilgrimage Guide 2026–27 | Dates, Booking & Travel",
+                    "sentiment": "Positive",
+                    "relevant": true,
+                    "sectors": [
+                        "Tourism",
+                        "Hospitality",
+                        "Transportation"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [
+                        "Book your accommodation and Virtual Q darshan at least 30–60 days in advance if travelling during Mandala or Makaravilakku season.",
+                        "Planning a Sabarimala pilgrimage involves temple timings, Virtual Q booking, trekking logistics, accommodation, and transportation."
+                    ],
+                    "confidence": 0.95
+                },
+                {
+                    "title": "Makaravilakku 2027: Date, Makara Jyothi Time, Thiruvabharanam | Deva AI Blog",
+                    "sentiment": "Neutral",
+                    "relevant": true,
+                    "sectors": [
+                        "Tourism",
+                        "Retail"
+                    ],
+                    "time_period": "2027",
+                    "evidence": [
+                        "Read the next section before you book travel, and check the Board's notice in early January."
+                    ],
+                    "confidence": 0.9
+                }
+            ]
+        }
+    },
+    "limitations": [
+        "Publication dates were missing for all collected articles.",
+        "Historical information should not be treated as a 2027 forecast.",
+        "Sentiment reflects collected article content, not actual sales data.",
+        "AI-generated findings require verification against original sources."
+    ]
+}
